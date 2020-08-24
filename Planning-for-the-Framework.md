@@ -1,0 +1,2 @@
+The Framework as a special branch called **Features** to make sure that new features are developed.
+This is also used as a testing ground for new ideas therefor it is not recommended to uses the branch.
